@@ -13,6 +13,7 @@
 * models: external/relay, JR, mini
 * buzzer? speech?
 * tons of LEDs
+* poor antenna / no antenna / SWR meter / antenna analyzer
 
 ### RX
 * wireless firmware updates
