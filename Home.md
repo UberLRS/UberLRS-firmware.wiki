@@ -25,6 +25,7 @@
 * models: mini (PPM only), micro (4-6 channel), mega(8-12 channel), massive(16+ch)
 * adjustable 'update' rate on outputs (50-400z) can be set for subgroups allowing e.g. 4 outputs at 400Hz + 4 at 50Hz etc.
 * tons of LEDs
+* 'ratelimit' for channels (servo slowdown for retracts etc.)
 
 ### RF
 * unique bind code (use serial from TX CPU)
