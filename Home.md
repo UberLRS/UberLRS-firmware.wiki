@@ -40,6 +40,7 @@
 ### Other
 * openTX integration
 * 'upgrade' support, old settings imported on FW upgrade
+* realtime OS, like CoOS. This may make the code quite a bit more maintainable. 
 
 ### Auxilary features
 * beacon mode that's super interesting and innovative
